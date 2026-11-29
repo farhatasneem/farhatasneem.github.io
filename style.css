@@ -170,3 +170,14 @@ li, p, h1, h2, .item-title { overflow-wrap: anywhere; }
 .icon-link svg { height: 20px; width: auto; display: block; }
 .icon-link:hover, .icon-link:focus-visible { color: var(--accent2); background: var(--chip); }
 .icon-link:focus-visible { outline: 2px solid var(--accent2); outline-offset: 1px; }
+
+/* ── reference-list entries (Research page) ─────────────────────────
+   APA hanging indent: first line flush, continuations indented. */
+ul.cites li { margin: 0 0 20px; }
+.cite { margin: 0; font-size: 15.5px; padding-left: 2.2rem; text-indent: -2.2rem; }
+.cite em { font-style: italic; }
+.cite-note { margin: 6px 0 0 2.2rem; font-size: 14.5px; color: var(--muted); }
+@media (max-width: 30rem) {
+  .cite { padding-left: 1.2rem; text-indent: -1.2rem; }
+  .cite-note { margin-left: 1.2rem; }
+}
