@@ -57,11 +57,12 @@
       </div>
       <div class="entry">
         <h4>Resident PhD Fellow &mdash; International Growth Centre (IGC)</h4>
-        <p class="when">November 2025 &ndash; April 2026 </p>
+        <p class="when">November 2025 &ndash; April 2026</p>
         <ul>
           <li>Examined the impact of climate change on economic activity in Bangladesh using remote-sensing and climate data, identifying regional and sectoral vulnerabilities.</li>
           <li>Contributed to adaptation and development policy analysis supporting climate-resilient growth in Bangladesh and other developing economies.</li>
         </ul>
+        <p class="item-links"><a href="https://www.theigc.org/people/farha-tasneem">IGC profile</a></p>
       </div>
       <div class="entry">
         <h4>Programme Associate, Research Division &mdash; Centre for Policy Dialogue (CPD)</h4>
@@ -115,8 +116,21 @@
     try { localStorage.setItem("theme", next); } catch (e) {}
   });
 })();
-</script
-  <script data-goatcounter="https://farha.goatcounter.com/count"
+
+/* Any link pointing off this site opens in a new tab. Internal links are
+   left alone, so the nav behaves normally. rel=noopener stops the new page
+   from getting a handle on this one. Add links freely; this picks them up. */
+(function(){
+  var here = location.hostname;
+  Array.prototype.forEach.call(document.querySelectorAll('a[href^="http"]'), function (a) {
+    if (a.hostname && a.hostname !== here) {
+      a.target = "_blank";
+      if (a.rel.indexOf("noopener") === -1) { a.rel = (a.rel + " noopener").trim(); }
+    }
+  });
+})();
+</script>
+<script data-goatcounter="https://farha.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
